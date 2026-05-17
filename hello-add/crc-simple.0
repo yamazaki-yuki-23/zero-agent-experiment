@@ -1,0 +1,7 @@
+pub fun main(world: World) -> Void raises {
+    let bytes = std.mem.span("hello zero\n")
+    let checksum = std.codec.crc32Bytes(bytes)
+    check world.out.write("crc32(hello zero\\n) = ")
+    check world.out.writeHex32(checksum)
+    check world.out.write("\n")
+}

@@ -1,0 +1,3 @@
+pub fun main(world: World) -> Void raises {
+    world.out.write("missing check keyword\n")
+}
